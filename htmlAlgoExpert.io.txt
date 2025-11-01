@@ -1,0 +1,68 @@
+
+
+1] sign-up form
+
+<form>
+  <label for="username">Username:</label>
+  <input type="text" id="username" required />
+
+  <label for="password">Password:</label>
+  <input type="password" id="password" required />
+
+  <label for="email">Email:</label>
+  <input type="email" id="email" required />
+
+  <label for="number">Phone Number:</label>
+  <input type="tel" id="number" />
+
+  <label for="dob">Date of Birth:</label>
+  <input type="date" id="dob" />
+
+  <label for="agree">I agree to the TOS</label>
+  <input type="checkbox" id="agree" required />
+
+  <button>Sign Up</button>
+</form>
+
+
+2]item card
+
+
+<table> 
+    <caption>Item Cart</caption>
+  <thead>
+    <tr>
+    <th>Item</th>
+    <th>Price</th>
+    <th>Quantity</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+    <th>Banana</th>
+    <td>$1.00</td>
+    <td>3</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+     <th>Burger</th>
+    <td>$6.90</td>
+    <td>1</td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+     <th>Cookie</th>
+    <td>$4.20</td>
+    <td>4</td>
+    </tr>
+  </tbody>
+  <tfoot>
+    <tr>
+      <th>Total</th>
+      <td>$12.10</td>
+      <td>8</td>
+    </tr>
+  </tfoot>
+</table>
